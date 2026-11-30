@@ -1688,7 +1688,7 @@
                 }
               },
               "$type": "color",
-              "$value": "{color.primitives.neutral_soft.900}"
+              "$value": "{color.primitives.neutral_soft.800}"
             },
             "icon": {
               "$type": "color",
