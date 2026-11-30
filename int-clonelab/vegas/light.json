@@ -566,7 +566,7 @@
         },
         "tertiary": {
           "$type": "color",
-          "$value": "{color.primitives.neutral_soft.700}"
+          "$value": "{color.primitives.neutral_soft.800}"
         },
         "disabled": {
           "$extensions": {
