@@ -1536,7 +1536,7 @@
         "page-control": {
           "container": {
             "$type": "color",
-            "$value": "{color.contextual.navigation.toolbar.button.text.enabled.container}"
+            "$value": "{color.primitives.neutral_soft.800}"
           },
           "dots": {
             "selected": {
