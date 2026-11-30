@@ -26,7 +26,10 @@
       "text_styles.label.medium": "S:9f9641550d4970def04424804adc6cdbf64ada32,",
       "text_styles.label.medium_emphasized": "S:d56ce9d076fe7b9e8c6d2fd362f938ce1cfefa1b,",
       "text_styles.label.small": "S:96ad813fc4af8192b46b2c6ce83b6a25dc367ecd,",
-      "text_styles.label.small_emphasized": "S:4071ae5f71515c39713fd42a01d86ce254f1a12c,"
+      "text_styles.label.small_emphasized": "S:4071ae5f71515c39713fd42a01d86ce254f1a12c,",
+      "shadow.low": "S:a720be2a3a50ae5cc3bf7901903e758dd5a3e6cf,",
+      "shadow.medium": "S:361b3151a122f90f640f39278685166334cee0f9,",
+      "shadow.high": "S:d3c5974951c4d8cad127eec65ff605e6810377f3,"
     },
     "selectedTokenSets": {
       "vegas/light": "enabled"
@@ -465,7 +468,10 @@
       "text_styles.label.medium": "S:9f9641550d4970def04424804adc6cdbf64ada32,",
       "text_styles.label.medium_emphasized": "S:d56ce9d076fe7b9e8c6d2fd362f938ce1cfefa1b,",
       "text_styles.label.small": "S:96ad813fc4af8192b46b2c6ce83b6a25dc367ecd,",
-      "text_styles.label.small_emphasized": "S:4071ae5f71515c39713fd42a01d86ce254f1a12c,"
+      "text_styles.label.small_emphasized": "S:4071ae5f71515c39713fd42a01d86ce254f1a12c,",
+      "shadow.low": "S:a720be2a3a50ae5cc3bf7901903e758dd5a3e6cf,",
+      "shadow.medium": "S:361b3151a122f90f640f39278685166334cee0f9,",
+      "shadow.high": "S:d3c5974951c4d8cad127eec65ff605e6810377f3,"
     },
     "selectedTokenSets": {
       "vegas/dark": "enabled"
