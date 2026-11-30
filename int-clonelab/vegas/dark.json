@@ -855,7 +855,7 @@
             "enabled": {
               "container": {
                 "$type": "color",
-                "$value": "{color.primitives.neutral_strong.400}"
+                "$value": "{color.primitives.neutral_strong.300}"
               },
               "label": {
                 "$type": "color",
@@ -1052,8 +1052,17 @@
           "control": {
             "selected": {
               "container": {
+                "$extensions": {
+                  "studio.tokens": {
+                    "modify": {
+                      "type": "alpha",
+                      "value": "{opacity.primitives.500}",
+                      "space": "lch"
+                    }
+                  }
+                },
                 "$type": "color",
-                "$value": "{color.primitives.neutral_strong.200}"
+                "$value": "{color.primitives.neutral_soft.800}"
               },
               "label": {
                 "$type": "color",
@@ -1082,7 +1091,7 @@
               "on": {
                 "track": {
                   "$type": "color",
-                  "$value": "{color.primitives.green.400}"
+                  "$value": "{color.primitives.brand.500}"
                 },
                 "knob": {
                   "$type": "color",
@@ -1112,7 +1121,7 @@
               "on": {
                 "track": {
                   "$type": "color",
-                  "$value": "{color.primitives.green.900}"
+                  "$value": "{color.primitives.brand.900}"
                 },
                 "knob": {
                   "$type": "color",
@@ -1366,8 +1375,17 @@
           "control": {
             "selected": {
               "background": {
+                "$extensions": {
+                  "studio.tokens": {
+                    "modify": {
+                      "type": "alpha",
+                      "value": "{opacity.primitives.500}",
+                      "space": "lch"
+                    }
+                  }
+                },
                 "$type": "color",
-                "$value": "{color.primitives.neutral_strong.200}"
+                "$value": "{color.primitives.neutral_soft.800}"
               },
               "label": {
                 "$type": "color",
@@ -1502,8 +1520,17 @@
             "$value": "{color.semantic.surface.tertiary}"
           },
           "items": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.primitives.500}",
+                  "space": "lch"
+                }
+              }
+            },
             "$type": "color",
-            "$value": "{color.contextual.controls.button.tertiary.enabled.container}"
+            "$value": "{color.primitives.neutral_soft.800}"
           }
         },
         "page-control": {
