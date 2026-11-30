@@ -1520,8 +1520,17 @@
             "$value": "{color.semantic.surface.tertiary}"
           },
           "items": {
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "{opacity.primitives.500}",
+                  "space": "lch"
+                }
+              }
+            },
             "$type": "color",
-            "$value": "{color.contextual.controls.button.tertiary.enabled.container}"
+            "$value": "{color.primitives.neutral_soft.800}"
           }
         },
         "page-control": {
