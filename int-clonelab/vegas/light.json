@@ -1682,26 +1682,17 @@
                 "studio.tokens": {
                   "modify": {
                     "type": "alpha",
-                    "value": "{opacity.primitives.400}",
+                    "value": "{opacity.primitives.500}",
                     "space": "lch"
                   }
                 }
               },
               "$type": "color",
-              "$value": "{color.primitives.neutral_soft.800}"
+              "$value": "{color.primitives.neutral_soft.900}"
             },
             "icon": {
-              "$extensions": {
-                "studio.tokens": {
-                  "modify": {
-                    "type": "alpha",
-                    "value": "{opacity.primitives.400}",
-                    "space": "lch"
-                  }
-                }
-              },
               "$type": "color",
-              "$value": "{color.primitives.neutral_soft.800}"
+              "$value": "{color.primitives.neutral_soft.600}"
             }
           }
         }
