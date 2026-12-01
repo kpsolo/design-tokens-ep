@@ -589,11 +589,11 @@
         },
         "secondary": {
           "$type": "color",
-          "$value": "{color.primitives.neutral_soft.500}"
+          "$value": "{color.primitives.neutral_soft.300}"
         },
         "tertiary": {
           "$type": "color",
-          "$value": "{color.primitives.neutral_soft.900}"
+          "$value": "{color.primitives.neutral_soft.700}"
         },
         "disabled": {
           "$extensions": {
