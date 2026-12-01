@@ -821,7 +821,7 @@
               }
             }
           },
-          "secondaty": {
+          "secondary": {
             "enabled": {
               "container": {
                 "$type": "color",
@@ -1677,7 +1677,7 @@
             }
           },
           "skeleton": {
-            "conteiner": {
+            "container": {
               "$extensions": {
                 "studio.tokens": {
                   "modify": {
