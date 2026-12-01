@@ -2538,5 +2538,9 @@
       "$type": "dimension",
       "$value": "12px"
     }
+  },
+  "test": {
+    "$type": "color",
+    "$value": "#"
   }
 }
