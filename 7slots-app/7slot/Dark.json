@@ -786,6 +786,20 @@
             "type": "color"
           }
         }
+      },
+      "gradients": {
+        "primary": {
+          "value": "{color.primitives.black.50}",
+          "type": "color"
+        },
+        "secondary": {
+          "value": "{color.primitives.neutral_strong.900}",
+          "type": "color"
+        },
+        "tertiary": {
+          "value": "{color.primitives.neutral_strong.800}",
+          "type": "color"
+        }
       }
     },
     "contextual": {
@@ -2293,7 +2307,7 @@
     },
     "semantic": {
       "small": {
-        "value": "{radius.primitives.100}",
+        "value": "{radius.primitives.50}",
         "type": "borderRadius"
       },
       "medium": {
@@ -2305,7 +2319,7 @@
         "type": "borderRadius"
       },
       "extra-large": {
-        "value": "{radius.primitives.700}",
+        "value": "{radius.primitives.600}",
         "type": "borderRadius"
       },
       "full": {

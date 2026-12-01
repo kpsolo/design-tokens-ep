@@ -1420,5 +1420,14 @@
       "semantic-dimension.heavy": "159c406438a8dbf371fca3772221e226d1811dd1",
       "semantic-dimension.max": "6474f92c989e3be65259b3f7e76301d19fdf5c0c"
     }
+  },
+  {
+    "id": "9694be244dbbc998be610f88916fbc7688756785",
+    "name": "7slots",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "7slot/Dark": "enabled"
+    },
+    "$figmaVariableReferences": {}
   }
 ]
