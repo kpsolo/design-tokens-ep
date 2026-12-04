@@ -2289,7 +2289,7 @@
         "type": "borderRadius"
       },
       "500": {
-        "value": "24",
+        "value": "28",
         "type": "borderRadius"
       },
       "600": {
@@ -2323,7 +2323,7 @@
         "type": "borderRadius"
       },
       "medium": {
-        "value": "{radius.primitives.300}",
+        "value": "{radius.primitives.200}",
         "type": "borderRadius"
       },
       "large": {
@@ -2331,7 +2331,7 @@
         "type": "borderRadius"
       },
       "extra-large": {
-        "value": "{radius.primitives.600}",
+        "value": "{radius.primitives.700}",
         "type": "borderRadius"
       },
       "full": {
@@ -2347,11 +2347,11 @@
             "type": "borderRadius"
           },
           "medium": {
-            "value": "{radius.primitives.full}",
+            "value": "{radius.primitives.200}",
             "type": "borderRadius"
           },
           "large": {
-            "value": "{radius.primitives.full}",
+            "value": "{radius.primitives.200}",
             "type": "borderRadius"
           }
         },
@@ -2403,13 +2403,13 @@
       "input": {
         "search-field": {
           "container": {
-            "value": "{radius.primitives.full}",
+            "value": "{radius.primitives.200}",
             "type": "borderRadius"
           }
         },
         "text-field": {
           "container": {
-            "value": "{radius.primitives.full}",
+            "value": "{radius.primitives.200}",
             "type": "borderRadius"
           }
         }
@@ -2451,7 +2451,7 @@
       "feedback": {
         "snackbar": {
           "container": {
-            "value": "{radius.primitives.500}",
+            "value": "{radius.primitives.300}",
             "type": "borderRadius"
           }
         }
@@ -2465,7 +2465,7 @@
         },
         "tooltip": {
           "container": {
-            "value": "{radius.primitives.400}",
+            "value": "{radius.primitives.300}",
             "type": "borderRadius"
           }
         }
