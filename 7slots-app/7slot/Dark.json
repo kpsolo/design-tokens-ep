@@ -153,48 +153,6 @@
     "primitives": {
       "brand": {
         "50": {
-          "value": "rgba(239, 250, 242, 1)",
-          "type": "color"
-        },
-        "100": {
-          "value": "rgba(219, 244, 227, 1)",
-          "type": "color"
-        },
-        "200": {
-          "value": "rgba(184, 233, 199, 1)",
-          "type": "color"
-        },
-        "300": {
-          "value": "rgba(144, 219, 170, 1)",
-          "type": "color"
-        },
-        "400": {
-          "value": "rgba(103, 205, 143, 1)",
-          "type": "color"
-        },
-        "500": {
-          "value": "rgba(57, 189, 117, 1)",
-          "type": "color"
-        },
-        "600": {
-          "value": "rgba(34, 159, 94, 1)",
-          "type": "color"
-        },
-        "700": {
-          "value": "rgba(15, 125, 72, 1)",
-          "type": "color"
-        },
-        "800": {
-          "value": "rgba(7, 93, 51, 1)",
-          "type": "color"
-        },
-        "900": {
-          "value": "rgba(4, 62, 33, 1)",
-          "type": "color"
-        }
-      },
-      "accent": {
-        "50": {
           "value": "rgba(242, 247, 255, 1)",
           "type": "color"
         },
@@ -232,6 +190,48 @@
         },
         "900": {
           "value": "rgba(1, 28, 73, 1)",
+          "type": "color"
+        }
+      },
+      "accent": {
+        "50": {
+          "value": "rgba(239, 250, 242, 1)",
+          "type": "color"
+        },
+        "100": {
+          "value": "rgba(219, 244, 227, 1)",
+          "type": "color"
+        },
+        "200": {
+          "value": "rgba(184, 233, 199, 1)",
+          "type": "color"
+        },
+        "300": {
+          "value": "rgba(144, 219, 170, 1)",
+          "type": "color"
+        },
+        "400": {
+          "value": "rgba(103, 205, 143, 1)",
+          "type": "color"
+        },
+        "500": {
+          "value": "rgba(57, 189, 117, 1)",
+          "type": "color"
+        },
+        "600": {
+          "value": "rgba(34, 159, 94, 1)",
+          "type": "color"
+        },
+        "700": {
+          "value": "rgba(15, 125, 72, 1)",
+          "type": "color"
+        },
+        "800": {
+          "value": "rgba(7, 93, 51, 1)",
+          "type": "color"
+        },
+        "900": {
+          "value": "rgba(4, 62, 33, 1)",
           "type": "color"
         }
       },
