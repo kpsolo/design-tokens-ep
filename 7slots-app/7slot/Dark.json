@@ -461,20 +461,6 @@
     "semantic": {
       "background": {
         "primary": {
-          "value": "{color.primitives.black.50}",
-          "type": "color"
-        },
-        "secondary": {
-          "value": "{color.primitives.neutral_strong.900}",
-          "type": "color"
-        },
-        "tertiary": {
-          "value": "{color.primitives.neutral_strong.800}",
-          "type": "color"
-        }
-      },
-      "surface": {
-        "primary": {
           "value": "{color.primitives.neutral_strong.900}",
           "type": "color"
         },
@@ -484,6 +470,20 @@
         },
         "tertiary": {
           "value": "{color.primitives.neutral_strong.700}",
+          "type": "color"
+        }
+      },
+      "surface": {
+        "primary": {
+          "value": "{color.primitives.neutral_strong.800}",
+          "type": "color"
+        },
+        "secondary": {
+          "value": "{color.primitives.neutral_strong.700}",
+          "type": "color"
+        },
+        "tertiary": {
+          "value": "{color.primitives.neutral_strong.600}",
           "type": "color"
         }
       },
