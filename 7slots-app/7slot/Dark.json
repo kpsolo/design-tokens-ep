@@ -824,25 +824,25 @@
                 "type": "color"
               },
               "label": {
-                "value": "{color.primitives.accent.900}",
+                "value": "{color.primitives.accent.50}",
                 "type": "color"
               },
               "icon": {
-                "value": "{color.primitives.accent.900}",
+                "value": "{color.primitives.accent.50}",
                 "type": "color"
               }
             },
             "disabled": {
               "container": {
-                "value": "{color.primitives.accent.900}",
+                "value": "{color.primitives.accent.800}",
                 "type": "color"
               },
               "label": {
-                "value": "{color.primitives.accent.800}",
+                "value": "{color.primitives.accent.700}",
                 "type": "color"
               },
               "icon": {
-                "value": "{color.primitives.accent.800}",
+                "value": "{color.primitives.accent.700}",
                 "type": "color"
               }
             }
@@ -864,15 +864,15 @@
             },
             "disabled": {
               "container": {
-                "value": "{color.primitives.brand.900}",
+                "value": "{color.primitives.brand.700}",
                 "type": "color"
               },
               "label": {
-                "value": "{color.primitives.brand.800}",
+                "value": "{color.primitives.brand.600}",
                 "type": "color"
               },
               "icon": {
-                "value": "{color.primitives.brand.800}",
+                "value": "{color.primitives.brand.600}",
                 "type": "color"
               }
             }
@@ -894,7 +894,7 @@
             },
             "disabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.600}",
+                "value": "{color.primitives.neutral_strong.400}",
                 "type": "color"
               },
               "label": {
@@ -942,7 +942,7 @@
             },
             "disabled": {
               "border": {
-                "value": "{color.primitives.neutral_strong.600}",
+                "value": "{color.primitives.neutral_strong.400}",
                 "type": "color"
               },
               "label": {
@@ -990,7 +990,7 @@
             },
             "disabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.600}",
+                "value": "{color.primitives.neutral_strong.400}",
                 "type": "color"
               },
               "label": {
@@ -1038,7 +1038,7 @@
             },
             "disabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.600}",
+                "value": "{color.primitives.neutral_strong.400}",
                 "type": "color"
               },
               "label": {
