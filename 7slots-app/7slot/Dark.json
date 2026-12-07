@@ -475,15 +475,15 @@
       },
       "surface": {
         "primary": {
-          "value": "{color.primitives.neutral_strong.800}",
-          "type": "color"
-        },
-        "secondary": {
           "value": "{color.primitives.neutral_strong.700}",
           "type": "color"
         },
-        "tertiary": {
+        "secondary": {
           "value": "{color.primitives.neutral_strong.600}",
+          "type": "color"
+        },
+        "tertiary": {
+          "value": "{color.primitives.neutral_strong.500}",
           "type": "color"
         }
       },
