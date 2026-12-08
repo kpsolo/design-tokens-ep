@@ -612,7 +612,7 @@
       "intent": {
         "brand": {
           "primary": {
-            "value": "{color.primitives.brand.400}",
+            "value": "{color.primitives.brand.500}",
             "type": "color"
           },
           "secondary": {
@@ -640,7 +640,7 @@
         },
         "success": {
           "primary": {
-            "value": "{color.primitives.green.400}",
+            "value": "{color.primitives.green.500}",
             "type": "color"
           },
           "secondary": {
@@ -654,7 +654,7 @@
         },
         "warning": {
           "primary": {
-            "value": "{color.primitives.yellow.300}",
+            "value": "{color.primitives.yellow.500}",
             "type": "color"
           },
           "secondary": {
@@ -668,7 +668,7 @@
         },
         "danger": {
           "primary": {
-            "value": "{color.primitives.red.400}",
+            "value": "{color.primitives.red.500}",
             "type": "color"
           },
           "secondary": {
