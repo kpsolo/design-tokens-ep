@@ -1567,7 +1567,7 @@
           },
           "success": {
             "container": {
-              "value": "{color.primitives.neutral_strong.400}",
+              "value": "{color.primitives.green.600}",
               "type": "color"
             },
             "text": {
@@ -1575,13 +1575,13 @@
               "type": "color"
             },
             "icon": {
-              "value": "{color.semantic.intent.success.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             }
           },
           "warning": {
             "container": {
-              "value": "{color.primitives.neutral_strong.400}",
+              "value": "{color.primitives.yellow.600}",
               "type": "color"
             },
             "text": {
@@ -1589,13 +1589,13 @@
               "type": "color"
             },
             "icon": {
-              "value": "{color.semantic.intent.warning.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             }
           },
           "error": {
             "container": {
-              "value": "{color.primitives.neutral_strong.400}",
+              "value": "{color.primitives.red.600}",
               "type": "color"
             },
             "text": {
@@ -1603,7 +1603,7 @@
               "type": "color"
             },
             "icon": {
-              "value": "{color.semantic.intent.danger.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             }
           },
