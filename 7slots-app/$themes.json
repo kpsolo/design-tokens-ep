@@ -1758,10 +1758,6 @@
       "color.contextual.overlays.bottom-sheet.container": "d73ca161f4815c30a3d53be88961d336cfdb15ed",
       "color.contextual.overlays.bottom-sheet.underlay": "17e493c2874eb465e984bc7ebef49db99de4843e",
       "color.contextual.overlays.bottom-sheet.grabber": "1d6e12de85461fe4fdadf333438b4ffdd8371f13",
-      "color.contextual.data-display.badge.default.container": "f6917c4f50d5401245571b891d1ac180793e5a52",
-      "color.contextual.data-display.badge.default.text": "7760880bb9053d3edd5decc8e9a5d25159068ce2",
-      "color.contextual.data-display.badge.brand.container": "aa8c6b269d0c043298fa573defd83cc2a3334ce7",
-      "color.contextual.data-display.badge.brand.text": "cd67165304c8276f85479de2270785fd7340e462",
       "color.contextual.data-display.badge.tertiary.container": "4fba5175ab213217d503b09d4c8e22b79cd75f37",
       "color.contextual.data-display.badge.tertiary.text": "eafd0862d385da194b757513179ced4f40348c2f",
       "color.contextual.data-display.chip.selected.container": "6b2bf06a1d1f34e0225e2e6042d6f8fc79a018d5",
@@ -1863,7 +1859,13 @@
       "radius.contextual.data-display.tag.container": "14c78ac2ada7c658815dc06126e85d3fe584d7ce",
       "background-blur.low": "be2c02c59300b86b8e8e3e27dd1b794693c9b3d8",
       "background-blur.medium": "10ec1a7dc25ae844758c99e3656c0eb7055c9983",
-      "background-blur.high": "9d01b929f69a18515545a22d419f68445f6b6a04"
+      "background-blur.high": "9d01b929f69a18515545a22d419f68445f6b6a04",
+      "color.contextual.data-display.badge.primary.container": "f6917c4f50d5401245571b891d1ac180793e5a52",
+      "color.contextual.data-display.badge.primary.text": "7760880bb9053d3edd5decc8e9a5d25159068ce2",
+      "color.contextual.data-display.badge.secondary.container": "aa8c6b269d0c043298fa573defd83cc2a3334ce7",
+      "color.contextual.data-display.badge.secondary.text": "cd67165304c8276f85479de2270785fd7340e462",
+      "color.contextual.data-display.badge.quaternary.container": "0269a052cd5717409de4e25e332e60ad2852370a",
+      "color.contextual.data-display.badge.quaternary.text": "f0afd8f3aa5b210fe29fc63256753a35e157ebe6"
     },
     "$figmaCollectionId": "VariableCollectionId:30148:37156",
     "$figmaModeId": "30148:1"

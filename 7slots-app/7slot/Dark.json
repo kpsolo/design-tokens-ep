@@ -1732,7 +1732,27 @@
       },
       "data-display": {
         "badge": {
-          "default": {
+          "primary": {
+            "container": {
+              "value": "{color.semantic.intent.accent.primary}",
+              "type": "color"
+            },
+            "text": {
+              "value": "{color.primitives.white.50}",
+              "type": "color"
+            }
+          },
+          "secondary": {
+            "container": {
+              "value": "{color.semantic.intent.brand.primary}",
+              "type": "color"
+            },
+            "text": {
+              "value": "{color.primitives.white.50}",
+              "type": "color"
+            }
+          },
+          "tertiary": {
             "container": {
               "value": "{color.semantic.intent.danger.primary}",
               "type": "color"
@@ -1742,23 +1762,13 @@
               "type": "color"
             }
           },
-          "brand": {
+          "quaternary": {
             "container": {
-              "value": "{color.semantic.intent.accent.primary}",
+              "value": "{color.semantic.static.white.quaternary}",
               "type": "color"
             },
             "text": {
-              "value": "{color.primitives.black.50}",
-              "type": "color"
-            }
-          },
-          "tertiary": {
-            "container": {
-              "value": "{color.semantic.intent.neutral.tertiary}",
-              "type": "color"
-            },
-            "text": {
-              "value": "{color.semantic.intent.neutral.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             }
           }
