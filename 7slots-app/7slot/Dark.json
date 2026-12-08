@@ -321,43 +321,43 @@
       },
       "green": {
         "50": {
-          "value": "rgba(239, 251, 244, 1)",
+          "value": "rgba(234, 248, 240, 1)",
           "type": "color"
         },
         "100": {
-          "value": "rgba(211, 245, 226, 1)",
+          "value": "rgba(200, 240, 219, 1)",
           "type": "color"
         },
         "200": {
-          "value": "rgba(177, 238, 208, 1)",
+          "value": "rgba(160, 231, 196, 1)",
           "type": "color"
         },
         "300": {
-          "value": "rgba(139, 232, 191, 1)",
+          "value": "rgba(116, 220, 171, 1)",
           "type": "color"
         },
         "400": {
-          "value": "rgba(80, 233, 159, 1)",
+          "value": "rgba(60, 217, 140, 1)",
           "type": "color"
         },
         "500": {
-          "value": "rgba(25, 229, 138, 1)",
+          "value": "rgba(20, 204, 123, 1)",
           "type": "color"
         },
         "600": {
-          "value": "rgba(32, 185, 123, 1)",
+          "value": "rgba(26, 166, 110, 1)",
           "type": "color"
         },
         "700": {
-          "value": "rgba(23, 128, 90, 1)",
+          "value": "rgba(19, 115, 80, 1)",
           "type": "color"
         },
         "800": {
-          "value": "rgba(20, 88, 63, 1)",
+          "value": "rgba(15, 79, 56, 1)",
           "type": "color"
         },
         "900": {
-          "value": "rgba(16, 64, 51, 1)",
+          "value": "rgba(11, 56, 44, 1)",
           "type": "color"
         }
       },
