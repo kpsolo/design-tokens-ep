@@ -1303,7 +1303,7 @@
           },
           "border": {
             "enabled": {
-              "value": "{color.semantic.border.secondary}",
+              "value": "{color.semantic.border.primary}",
               "type": "color"
             },
             "disabled": {
@@ -1325,7 +1325,7 @@
               "type": "color"
             },
             "placeholder": {
-              "value": "{color.semantic.text.tertiary}",
+              "value": "{color.semantic.text.secondary}",
               "type": "color"
             },
             "disabled": {
@@ -1339,7 +1339,7 @@
               "type": "color"
             },
             "remove": {
-              "value": "{color.semantic.icon.tertiary}",
+              "value": "{color.semantic.icon.secondary}",
               "type": "color"
             },
             "disabled": {
