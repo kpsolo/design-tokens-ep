@@ -1187,7 +1187,7 @@
             "disabled": {
               "selected": {
                 "container": {
-                  "value": "{color.primitives.brand.900}",
+                  "value": "{color.primitives.brand.800}",
                   "type": "color"
                 },
                 "ball": {
@@ -1225,7 +1225,7 @@
             "disabled": {
               "checked": {
                 "background": {
-                  "value": "{color.primitives.brand.900}",
+                  "value": "{color.primitives.brand.800}",
                   "type": "color"
                 },
                 "checkmark": {
