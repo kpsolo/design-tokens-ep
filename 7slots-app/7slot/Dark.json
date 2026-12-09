@@ -1137,7 +1137,7 @@
             "disabled": {
               "on": {
                 "track": {
-                  "value": "{color.primitives.brand.900}",
+                  "value": "{color.primitives.brand.800}",
                   "type": "color"
                 },
                 "knob": {
