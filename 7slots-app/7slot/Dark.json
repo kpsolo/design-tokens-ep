@@ -279,23 +279,23 @@
       },
       "neutral_strong": {
         "50": {
-          "value": "rgba(52, 90, 148, 1)",
+          "value": "rgba(87, 131, 185, 1)",
           "type": "color"
         },
         "100": {
-          "value": "rgba(48, 85, 143, 1)",
+          "value": "rgba(72, 113, 169, 1)",
           "type": "color"
         },
         "200": {
-          "value": "rgba(43, 79, 138, 1)",
+          "value": "rgba(59, 97, 155, 1)",
           "type": "color"
         },
         "300": {
-          "value": "rgba(39, 73, 133, 1)",
+          "value": "rgba(47, 83, 143, 1)",
           "type": "color"
         },
         "400": {
-          "value": "rgba(34, 67, 128, 1)",
+          "value": "rgba(37, 71, 132, 1)",
           "type": "color"
         },
         "500": {
