@@ -1708,7 +1708,7 @@
       "overlays": {
         "bottom-sheet": {
           "container": {
-            "value": "{color.semantic.background.secondary}",
+            "value": "{color.semantic.background.primary}",
             "type": "color"
           },
           "underlay": {
