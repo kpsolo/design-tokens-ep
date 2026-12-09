@@ -465,11 +465,11 @@
           "type": "color"
         },
         "secondary": {
-          "value": "{color.primitives.neutral_strong.800}",
+          "value": "{color.primitives.neutral_strong.700}",
           "type": "color"
         },
         "tertiary": {
-          "value": "{color.primitives.neutral_strong.700}",
+          "value": "{color.primitives.neutral_strong.500}",
           "type": "color"
         }
       },
@@ -1838,29 +1838,29 @@
         "status": {
           "accent": {
             "container": {
-              "value": "{color.semantic.intent.accent.tertiary}",
+              "value": "{color.semantic.intent.accent.primary}",
               "type": "color"
             },
             "label": {
-              "value": "{color.semantic.intent.accent.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             },
             "icon": {
-              "value": "{color.semantic.intent.accent.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             }
           },
           "brand": {
             "container": {
-              "value": "{color.semantic.intent.brand.tertiary}",
+              "value": "{color.semantic.intent.brand.primary}",
               "type": "color"
             },
             "label": {
-              "value": "{color.semantic.intent.brand.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             },
             "icon": {
-              "value": "{color.semantic.intent.brand.primary}",
+              "value": "{color.primitives.white.50}",
               "type": "color"
             }
           },
