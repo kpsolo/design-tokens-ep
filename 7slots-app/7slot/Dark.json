@@ -1386,13 +1386,13 @@
       "navigation": {
         "tab-bar": {
           "container": {
-            "value": "{color.contextual.controls.segmented.container}",
+            "value": "{color.primitives.neutral_strong.900}",
             "type": "color"
           },
           "control": {
             "selected": {
               "background": {
-                "value": "{color.primitives.neutral_strong.200}",
+                "value": "{color.primitives.neutral_strong.600}",
                 "type": "color"
               },
               "label": {
@@ -1406,7 +1406,21 @@
             },
             "unselected": {
               "label": {
-                "value": "{color.primitives.white.50}",
+                "value": "{color.primitives.neutral_soft.400}",
+                "type": "color"
+              },
+              "icon": {
+                "value": "{color.primitives.neutral_soft.400}",
+                "type": "color"
+              }
+            },
+            "accent": {
+              "background": {
+                "value": "{color.primitives.accent.500}",
+                "type": "color"
+              },
+              "label": {
+                "value": "{color.primitives.neutral_soft.400}",
                 "type": "color"
               },
               "icon": {

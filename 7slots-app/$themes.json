@@ -1865,7 +1865,10 @@
       "color.contextual.data-display.badge.secondary.container": "aa8c6b269d0c043298fa573defd83cc2a3334ce7",
       "color.contextual.data-display.badge.secondary.text": "cd67165304c8276f85479de2270785fd7340e462",
       "color.contextual.data-display.badge.quaternary.container": "0269a052cd5717409de4e25e332e60ad2852370a",
-      "color.contextual.data-display.badge.quaternary.text": "f0afd8f3aa5b210fe29fc63256753a35e157ebe6"
+      "color.contextual.data-display.badge.quaternary.text": "f0afd8f3aa5b210fe29fc63256753a35e157ebe6",
+      "color.contextual.navigation.tab-bar.control.accent.background": "606f7444f31d6222857e27f3c446e8cc85b2a6d8",
+      "color.contextual.navigation.tab-bar.control.accent.label": "28a73953ec91362c6b8ae00056b988fbc3871943",
+      "color.contextual.navigation.tab-bar.control.accent.icon": "450a3295c8bb0ed2423c498f245db4fd1ed978eb"
     },
     "$figmaCollectionId": "VariableCollectionId:30148:37156",
     "$figmaModeId": "30148:1"
