@@ -2412,7 +2412,7 @@
           },
           "checkbox": {
             "container": {
-              "value": "{radius.primitives.100}",
+              "value": "{radius.primitives.50}",
               "type": "borderRadius"
             }
           }
