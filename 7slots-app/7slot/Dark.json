@@ -864,15 +864,15 @@
             },
             "disabled": {
               "container": {
-                "value": "{color.primitives.brand.700}",
+                "value": "{color.primitives.brand.800}",
                 "type": "color"
               },
               "label": {
-                "value": "{color.primitives.brand.600}",
+                "value": "{color.primitives.brand.700}",
                 "type": "color"
               },
               "icon": {
-                "value": "{color.primitives.brand.600}",
+                "value": "{color.primitives.brand.700}",
                 "type": "color"
               }
             }
@@ -976,15 +976,15 @@
           "danger": {
             "enabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.300}",
+                "value": "{color.primitives.red.500}",
                 "type": "color"
               },
               "label": {
-                "value": "{color.primitives.red.500}",
+                "value": "{color.primitives.red.50}",
                 "type": "color"
               },
               "icon": {
-                "value": "{color.primitives.red.500}",
+                "value": "{color.primitives.red.50}",
                 "type": "color"
               }
             },
