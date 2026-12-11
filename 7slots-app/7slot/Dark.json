@@ -465,11 +465,11 @@
           "type": "color"
         },
         "secondary": {
-          "value": "{color.primitives.neutral_strong.700}",
+          "value": "{color.primitives.neutral_strong.800}",
           "type": "color"
         },
         "tertiary": {
-          "value": "{color.primitives.neutral_strong.500}",
+          "value": "{color.primitives.neutral_strong.700}",
           "type": "color"
         }
       },
