@@ -1395,13 +1395,13 @@
       "navigation": {
         "tab-bar": {
           "container": {
-            "value": "{color.primitives.neutral_strong.900}",
+            "value": "{color.primitives.neutral_strong.400}",
             "type": "color"
           },
           "control": {
             "selected": {
               "background": {
-                "value": "{color.primitives.neutral_soft.900}",
+                "value": "{color.primitives.neutral_strong.900}",
                 "type": "color",
                 "$extensions": {
                   "studio.tokens": {
