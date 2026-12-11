@@ -880,7 +880,7 @@
           "tertiary": {
             "enabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.500}",
+                "value": "{color.primitives.neutral_strong.200}",
                 "type": "color"
               },
               "label": {
@@ -928,7 +928,7 @@
           "outlined": {
             "enabled": {
               "border": {
-                "value": "{color.primitives.neutral_strong.500}",
+                "value": "{color.primitives.neutral_strong.200}",
                 "type": "color"
               },
               "label": {
@@ -976,7 +976,7 @@
           "danger": {
             "enabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.500}",
+                "value": "{color.primitives.neutral_strong.200}",
                 "type": "color"
               },
               "label": {
