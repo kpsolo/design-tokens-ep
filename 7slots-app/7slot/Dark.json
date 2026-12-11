@@ -237,11 +237,11 @@
       },
       "neutral_soft": {
         "50": {
-          "value": "rgba(219, 227, 243, 1)",
+          "value": "rgba(238, 243, 251, 1)",
           "type": "color"
         },
         "100": {
-          "value": "rgba(203, 214, 235, 1)",
+          "value": "rgba(223, 231, 246, 1)",
           "type": "color"
         },
         "200": {
