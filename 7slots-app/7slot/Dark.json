@@ -880,7 +880,7 @@
           "tertiary": {
             "enabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.200}",
+                "value": "{color.primitives.neutral_strong.300}",
                 "type": "color"
               },
               "label": {
@@ -976,7 +976,7 @@
           "danger": {
             "enabled": {
               "container": {
-                "value": "{color.primitives.neutral_strong.200}",
+                "value": "{color.primitives.neutral_strong.300}",
                 "type": "color"
               },
               "label": {
@@ -1078,8 +1078,17 @@
           "control": {
             "selected": {
               "container": {
-                "value": "{color.primitives.neutral_strong.200}",
-                "type": "color"
+                "value": "{color.primitives.neutral_soft.900}",
+                "type": "color",
+                "$extensions": {
+                  "studio.tokens": {
+                    "modify": {
+                      "type": "alpha",
+                      "value": "{opacity.primitives.500}",
+                      "space": "lch"
+                    }
+                  }
+                }
               },
               "label": {
                 "value": "{color.primitives.white.50}",
@@ -1392,8 +1401,17 @@
           "control": {
             "selected": {
               "background": {
-                "value": "{color.primitives.neutral_strong.600}",
-                "type": "color"
+                "value": "{color.primitives.neutral_soft.900}",
+                "type": "color",
+                "$extensions": {
+                  "studio.tokens": {
+                    "modify": {
+                      "type": "alpha",
+                      "value": "{opacity.primitives.500}",
+                      "space": "lch"
+                    }
+                  }
+                }
               },
               "label": {
                 "value": "{color.primitives.accent.500}",
