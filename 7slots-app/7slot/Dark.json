@@ -1381,7 +1381,7 @@
           "control": {
             "selected": {
               "background": {
-                "value": "{color.primitives.neutral_strong.900}",
+                "value": "{color.primitives.neutral_strong.500}",
                 "type": "color",
                 "$extensions": {
                   "studio.tokens": {
