@@ -437,7 +437,13 @@
       "color.contextual.controls.button.secondary.disabled.container": "221e35f341314b2be066a8d074cf294769690cc4",
       "color.contextual.controls.button.secondary.disabled.label": "a2e4b02793171431746ee83c573ccc3924a04114",
       "color.contextual.controls.button.secondary.disabled.icon": "47d8919fce5d607e69eb603d3d45b91b193f0ce1",
-      "color.contextual.feedback.progress.skeleton.container": "c59b40f2ff3cfe5153f066aa7ff60dd129afba87"
+      "color.contextual.feedback.progress.skeleton.container": "c59b40f2ff3cfe5153f066aa7ff60dd129afba87",
+      "color.contextual.data-display.tag.thumb.top.container": "46abcb272984c5a07a2da620f7d8610683d640a7",
+      "color.contextual.data-display.tag.thumb.top.label": "e396446f21b9837cc45f089139ed141953ad09b3",
+      "color.contextual.data-display.tag.thumb.exclusive.container": "a95f3d03b3dc4d603973972eda81d4751fcff6c2",
+      "color.contextual.data-display.tag.thumb.exclusive.label": "a2be6368d53d3f22e5c592cacdec9220a9ad0f34",
+      "color.contextual.data-display.tag.thumb.popular.container": "1f675c4136ce7d8394e1641c796a406e1e1d7a11",
+      "color.contextual.data-display.tag.thumb.popular.label": "6611e24a265771c044a92008944e7726e803382b"
     },
     "group": "Vegas"
   },
@@ -879,7 +885,13 @@
       "color.contextual.controls.button.secondary.disabled.container": "221e35f341314b2be066a8d074cf294769690cc4",
       "color.contextual.controls.button.secondary.disabled.label": "a2e4b02793171431746ee83c573ccc3924a04114",
       "color.contextual.controls.button.secondary.disabled.icon": "47d8919fce5d607e69eb603d3d45b91b193f0ce1",
-      "color.contextual.feedback.progress.skeleton.container": "c59b40f2ff3cfe5153f066aa7ff60dd129afba87"
+      "color.contextual.feedback.progress.skeleton.container": "c59b40f2ff3cfe5153f066aa7ff60dd129afba87",
+      "color.contextual.data-display.tag.thumb.top.container": "46abcb272984c5a07a2da620f7d8610683d640a7",
+      "color.contextual.data-display.tag.thumb.top.label": "e396446f21b9837cc45f089139ed141953ad09b3",
+      "color.contextual.data-display.tag.thumb.exclusive.container": "a95f3d03b3dc4d603973972eda81d4751fcff6c2",
+      "color.contextual.data-display.tag.thumb.exclusive.label": "a2be6368d53d3f22e5c592cacdec9220a9ad0f34",
+      "color.contextual.data-display.tag.thumb.popular.container": "1f675c4136ce7d8394e1641c796a406e1e1d7a11",
+      "color.contextual.data-display.tag.thumb.popular.label": "6611e24a265771c044a92008944e7726e803382b"
     },
     "group": "Vegas"
   }
