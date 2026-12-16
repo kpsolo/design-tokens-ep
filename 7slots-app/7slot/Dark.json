@@ -1048,6 +1048,44 @@
                 "type": "color"
               }
             }
+          },
+          "swipe": {
+            "default": {
+              "container": {
+                "value": "{color.primitives.white.50}",
+                "type": "color"
+              },
+              "fill": {
+                "value": "{color.primitives.accent.500}",
+                "type": "color"
+              },
+              "label": {
+                "value": "{color.primitives.black.50}",
+                "type": "color"
+              },
+              "icon": {
+                "value": "{color.primitives.white.50}",
+                "type": "color"
+              }
+            },
+            "active": {
+              "container": {
+                "value": "{color.primitives.white.50}",
+                "type": "color"
+              },
+              "fill": {
+                "value": "{color.primitives.accent.500}",
+                "type": "color"
+              },
+              "label": {
+                "value": "{color.primitives.white.50}",
+                "type": "color"
+              },
+              "icon": {
+                "value": "{color.primitives.white.50}",
+                "type": "color"
+              }
+            }
           }
         },
         "segmented": {

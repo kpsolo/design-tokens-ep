@@ -1867,7 +1867,15 @@
       "color.contextual.data-display.tag.thumb.new.container": "9283e6dc5993a71660383c887ff636eacdbe9479",
       "color.contextual.data-display.tag.thumb.new.label": "f09f7eff8a29648e6be8e99d0889d074402adafa",
       "color.contextual.data-display.tag.thumb.hot.container": "53e6bd60abf105f32a79a1af7bd76d7e06b6416f",
-      "color.contextual.data-display.tag.thumb.hot.label": "f1dd1e09293f27d7c806c1aa68b2e684d45619cc"
+      "color.contextual.data-display.tag.thumb.hot.label": "f1dd1e09293f27d7c806c1aa68b2e684d45619cc",
+      "color.contextual.controls.button.swipe.default.container": "339f35b7ee13bfc295f103ae01eb246395e75735",
+      "color.contextual.controls.button.swipe.default.fill": "388739fd8872ae7e4874a43818f51af40466e114",
+      "color.contextual.controls.button.swipe.default.label": "a21e058c372401031c88e83f002e29846353f216",
+      "color.contextual.controls.button.swipe.default.icon": "fb039294dbcfb31629c5ae7e4406e9521d53ac83",
+      "color.contextual.controls.button.swipe.active.container": "faeb9b5fecaa611d1bc2f15d5f412faadb86211d",
+      "color.contextual.controls.button.swipe.active.fill": "33ec5c160b330a77281d9d5c2990340056d9c03a",
+      "color.contextual.controls.button.swipe.active.label": "0aa155747b8b73a5a91f52dfe46ed5c030824bf8",
+      "color.contextual.controls.button.swipe.active.icon": "b0b279af21bfc481a5680a42f1e9a4413e6bbe84"
     },
     "$figmaCollectionId": "VariableCollectionId:30148:37156",
     "$figmaModeId": "30148:1"
