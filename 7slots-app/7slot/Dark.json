@@ -1413,13 +1413,13 @@
       "navigation": {
         "tab-bar": {
           "container": {
-            "value": "{color.primitives.neutral_strong.400}",
+            "value": "{color.primitives.neutral_strong.700}",
             "type": "color"
           },
           "control": {
             "selected": {
               "background": {
-                "value": "{color.primitives.neutral_strong.500}",
+                "value": "{color.primitives.neutral_strong.200}",
                 "type": "color",
                 "$extensions": {
                   "studio.tokens": {
