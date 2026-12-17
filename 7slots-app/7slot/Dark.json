@@ -908,47 +908,29 @@
           "outlined": {
             "enabled": {
               "border": {
-                "value": "{color.primitives.neutral_strong.200}",
+                "value": "{color.semantic.static.white.primary}",
                 "type": "color"
               },
               "label": {
-                "value": "{color.primitives.neutral_soft.50}",
+                "value": "{color.semantic.static.white.primary}",
                 "type": "color"
               },
               "icon": {
-                "value": "{color.primitives.neutral_soft.50}",
+                "value": "{color.semantic.static.white.primary}",
                 "type": "color"
               }
             },
             "disabled": {
               "border": {
-                "value": "{color.primitives.neutral_strong.400}",
+                "value": "{color.semantic.static.white.quaternary}",
                 "type": "color"
               },
               "label": {
-                "$extensions": {
-                  "studio.tokens": {
-                    "modify": {
-                      "type": "alpha",
-                      "value": "{opacity.primitives.200}",
-                      "space": "lch"
-                    }
-                  }
-                },
-                "value": "{color.primitives.white.50}",
+                "value": "{color.semantic.static.white.quaternary}",
                 "type": "color"
               },
               "icon": {
-                "$extensions": {
-                  "studio.tokens": {
-                    "modify": {
-                      "type": "alpha",
-                      "value": "{opacity.primitives.200}",
-                      "space": "lch"
-                    }
-                  }
-                },
-                "value": "{color.primitives.white.50}",
+                "value": "{color.semantic.static.white.quaternary}",
                 "type": "color"
               }
             }
