@@ -908,7 +908,7 @@
           "outlined": {
             "enabled": {
               "border": {
-                "value": "{color.semantic.static.white.primary}",
+                "value": "{color.semantic.static.white.secondary}",
                 "type": "color"
               },
               "label": {
