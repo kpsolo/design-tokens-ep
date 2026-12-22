@@ -1766,7 +1766,7 @@
             "type": "color"
           },
           "grabber": {
-            "value": "{color.semantic.border.primary}",
+            "value": "{color.semantic.static.white.secondary}",
             "type": "color"
           }
         }
