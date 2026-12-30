@@ -894,5 +894,25 @@
       "color.contextual.data-display.tag.thumb.popular.label": "6611e24a265771c044a92008944e7726e803382b"
     },
     "group": "Vegas"
+  },
+  {
+    "id": "2ec454044d8d695752378751c94d221ac73b76bc",
+    "name": "light",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "verde/light": "enabled"
+    },
+    "$figmaVariableReferences": {},
+    "group": "Verde"
+  },
+  {
+    "id": "7328b8e5d4d9b22c5f9f19a92e52ea556ce454a3",
+    "name": "dark",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "verde/dark": "enabled"
+    },
+    "$figmaVariableReferences": {},
+    "group": "Verde"
   }
 ]

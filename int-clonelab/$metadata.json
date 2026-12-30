@@ -1,6 +1,8 @@
 {
   "tokenSetOrder": [
     "vegas/light",
-    "vegas/dark"
+    "vegas/dark",
+    "verde/light",
+    "verde/dark"
   ]
 }
