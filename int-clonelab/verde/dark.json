@@ -2375,15 +2375,15 @@
         "button": {
           "small": {
             "$type": "borderRadius",
-            "$value": "{radius.primitives.full}"
+            "$value": "{radius.primitives.100}"
           },
           "medium": {
             "$type": "borderRadius",
-            "$value": "{radius.primitives.full}"
+            "$value": "{radius.primitives.200}"
           },
           "large": {
             "$type": "borderRadius",
-            "$value": "{radius.primitives.full}"
+            "$value": "{radius.primitives.200}"
           }
         },
         "segmented": {
@@ -2441,7 +2441,7 @@
         "text-field": {
           "container": {
             "$type": "borderRadius",
-            "$value": "{radius.primitives.full}"
+            "$value": "{radius.primitives.200}"
           }
         }
       },
