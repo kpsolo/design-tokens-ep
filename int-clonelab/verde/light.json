@@ -79,11 +79,11 @@
     "font_family": {
       "heading": {
         "$type": "fontFamilies",
-        "$value": "Open Sans"
+        "$value": "Inter"
       },
       "body": {
         "$type": "fontFamilies",
-        "$value": "Open Sans"
+        "$value": "Inter"
       }
     },
     "font_weight": {
