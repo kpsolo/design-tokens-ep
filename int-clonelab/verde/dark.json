@@ -154,295 +154,295 @@
       "brand": {
         "50": {
           "$type": "color",
-          "$value": "rgba(229, 238, 255, 1)"
+          "$value": "rgba(233, 252, 238, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(192, 213, 255, 1)"
+          "$value": "rgba(173, 246, 189, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(134, 174, 255, 1)"
+          "$value": "rgba(122, 234, 145, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(84, 137, 255, 1)"
+          "$value": "rgba(82, 219, 105, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(26, 88, 255, 1)"
+          "$value": "rgba(50, 200, 74, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(25, 84, 246, 1)"
+          "$value": "rgba(0, 178, 36, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(20, 74, 218, 1)"
+          "$value": "rgba(0, 153, 31, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(15, 60, 182, 1)"
+          "$value": "rgba(0, 128, 26, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(11, 47, 146, 1)"
+          "$value": "rgba(0, 102, 20, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(6, 30, 100, 1)"
+          "$value": "rgba(0, 77, 15, 1)"
         }
       },
       "accent": {
         "50": {
           "$type": "color",
-          "$value": "rgba(255, 244, 236, 1)"
+          "$value": "rgba(244, 255, 229, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(255, 228, 211, 1)"
+          "$value": "rgba(231, 253, 201, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(255, 198, 166, 1)"
+          "$value": "rgba(211, 251, 161, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(255, 160, 109, 1)"
+          "$value": "rgba(189, 249, 121, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(255, 125, 56, 1)"
+          "$value": "rgba(164, 245, 71, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(255, 94, 0, 1)"
+          "$value": "rgba(139, 237, 0, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(230, 80, 0, 1)"
+          "$value": "rgba(116, 208, 0, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(191, 61, 0, 1)"
+          "$value": "rgba(89, 178, 0, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(138, 45, 0, 1)"
+          "$value": "rgba(64, 128, 0, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(80, 26, 0, 1)"
+          "$value": "rgba(40, 81, 0, 1)"
         }
       },
       "neutral_soft": {
         "50": {
           "$type": "color",
-          "$value": "rgba(243, 246, 251, 1)"
+          "$value": "rgba(247, 247, 250, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(230, 235, 244, 1)"
+          "$value": "rgba(230, 230, 240, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(218, 224, 239, 1)"
+          "$value": "rgba(217, 215, 224, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(205, 214, 234, 1)"
+          "$value": "rgba(198, 197, 209, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(196, 206, 231, 1)"
+          "$value": "rgba(176, 174, 189, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(169, 181, 209, 1)"
+          "$value": "rgba(157, 155, 173, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(149, 161, 191, 1)"
+          "$value": "rgba(139, 136, 157, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(121, 133, 164, 1)"
+          "$value": "rgba(121, 118, 141, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(96, 109, 140, 1)"
+          "$value": "rgba(103, 100, 125, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(71, 83, 115, 1)"
+          "$value": "rgba(86, 82, 110, 1)"
         }
       },
       "neutral_strong": {
         "50": {
           "$type": "color",
-          "$value": "rgba(71, 83, 115, 1)"
+          "$value": "rgba(74, 70, 97, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(63, 75, 105, 1)"
+          "$value": "rgba(65, 61, 87, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(54, 65, 95, 1)"
+          "$value": "rgba(57, 54, 77, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(46, 57, 85, 1)"
+          "$value": "rgba(50, 46, 66, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(40, 50, 77, 1)"
+          "$value": "rgba(45, 43, 61, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(33, 42, 69, 1)"
+          "$value": "rgba(42, 39, 56, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(27, 36, 60, 1)"
+          "$value": "rgba(34, 32, 46, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(20, 28, 51, 1)"
+          "$value": "rgba(27, 25, 36, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(14, 21, 41, 1)"
+          "$value": "rgba(21, 20, 26, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(9, 15, 31, 1)"
+          "$value": "rgba(9, 8, 13, 1)"
         }
       },
       "green": {
         "50": {
           "$type": "color",
-          "$value": "rgba(234, 245, 235, 1)"
+          "$value": "rgba(128, 255, 153, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(202, 230, 205, 1)"
+          "$value": "rgba(94, 242, 120, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(151, 207, 159, 1)"
+          "$value": "rgba(46, 229, 83, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(101, 186, 118, 1)"
+          "$value": "rgba(34, 212, 68, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(60, 174, 89, 1)"
+          "$value": "rgba(20, 195, 53, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(0, 165, 68, 1)"
+          "$value": "rgba(0, 178, 36, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(0, 141, 57, 1)"
+          "$value": "rgba(1, 155, 32, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(0, 116, 46, 1)"
+          "$value": "rgba(0, 133, 27, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(1, 93, 35, 1)"
+          "$value": "rgba(0, 104, 21, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(1, 61, 22, 1)"
+          "$value": "rgba(0, 77, 15, 1)"
         }
       },
       "yellow": {
         "50": {
           "$type": "color",
-          "$value": "rgba(254, 247, 237, 1)"
+          "$value": "rgba(255, 223, 178, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(253, 235, 210, 1)"
+          "$value": "rgba(255, 207, 143, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(252, 216, 163, 1)"
+          "$value": "rgba(255, 191, 102, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(253, 198, 110, 1)"
+          "$value": "rgba(255, 178, 82, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(254, 189, 79, 1)"
+          "$value": "rgba(255, 164, 56, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(255, 178, 0, 1)"
+          "$value": "rgba(255, 149, 0, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(221, 155, 9, 1)"
+          "$value": "rgba(230, 134, 0, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(185, 128, 4, 1)"
+          "$value": "rgba(204, 119, 0, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(149, 103, 4, 1)"
+          "$value": "rgba(179, 104, 0, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(87, 56, 1, 1)"
+          "$value": "rgba(153, 90, 0, 1)"
         }
       },
       "red": {
         "50": {
           "$type": "color",
-          "$value": "rgba(254, 234, 231, 1)"
+          "$value": "rgba(255, 153, 170, 1)"
         },
         "100": {
           "$type": "color",
-          "$value": "rgba(252, 202, 195, 1)"
+          "$value": "rgba(255, 120, 139, 1)"
         },
         "200": {
           "$type": "color",
-          "$value": "rgba(247, 152, 140, 1)"
+          "$value": "rgba(255, 77, 106, 1)"
         },
         "300": {
           "$type": "color",
-          "$value": "rgba(239, 103, 91, 1)"
+          "$value": "rgba(255, 62, 88, 1)"
         },
         "400": {
           "$type": "color",
-          "$value": "rgba(233, 61, 53, 1)"
+          "$value": "rgba(255, 43, 68, 1)"
         },
         "500": {
           "$type": "color",
-          "$value": "rgba(228, 0, 20, 1)"
+          "$value": "rgba(255, 0, 43, 1)"
         },
         "600": {
           "$type": "color",
-          "$value": "rgba(195, 0, 15, 1)"
+          "$value": "rgba(203, 0, 34, 1)"
         },
         "700": {
           "$type": "color",
-          "$value": "rgba(162, 0, 11, 1)"
+          "$value": "rgba(153, 0, 26, 1)"
         },
         "800": {
           "$type": "color",
-          "$value": "rgba(130, 1, 7, 1)"
+          "$value": "rgba(127, 0, 22, 1)"
         },
         "900": {
           "$type": "color",
-          "$value": "rgba(86, 1, 3, 1)"
+          "$value": "rgba(102, 0, 17, 1)"
         }
       },
       "black": {
